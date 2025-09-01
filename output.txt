@@ -1,0 +1,6 @@
+Γ£à Successfully loaded JSON!
+Error: JSON does not contain 'keys'
+
+--- Test Cases ---
+Warning: Testcase 0 is missing 'base' or 'value'
+Warning: Testcase 1 is missing 'base' or 'value'
